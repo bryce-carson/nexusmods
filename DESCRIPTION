@@ -1,0 +1,17 @@
+Package: nexusmods
+Title: Query the public Nexus Mods API with your personal key
+Version: 0.0.0.9000
+Authors@R: 
+    person("Bryce", "Carson", , "bryce.a.carson@gmail.com", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0002-1362-2998"))
+Description: Useful for analyzing Nexus Mods data, or developing applications in R that will consume the API (such as a mod manager).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Imports: 
+    httr2,
+    purrr,
+    rlang
+Suggests: 
+    websocket
